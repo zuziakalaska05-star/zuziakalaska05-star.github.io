@@ -1,0 +1,11 @@
+body{
+    max-width: 800px;
+    margin:auto;
+    background-color:rgba(241, 155, 191, 0.753);
+    background-image:url(balet.png);
+}
+p{
+color:black;
+font-size:x-large ;
+font-family: cursive;
+}
